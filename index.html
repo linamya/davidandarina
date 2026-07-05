@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой mobile сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <main class="feed">
+        
+        <div class="photo-block">
+            <img src="blok1.png" alt="Фото 1">
+        </div>
+
+        <div class="music-wrapper">
+            <div class="circular-player">
+                <svg class="text-ring" viewBox="0 0 100 100">
+                    <path id="circlePath" d="M 50, 50 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" fill="none" />
+                    <text>
+                        <textPath href="#circlePath" startOffset="0%" textLength="264">
+                            включить музыку • включить музыку • включить музыку • 
+                        </textPath>
+                    </text>
+                </svg>
+                <button id="play-pause-btn" class="play-btn">
+                    <svg id="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg id="pause-icon" viewBox="0 0 24 24" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                </button>
+            </div>
+            <audio id="audio-track" loop src="music.mp3"></audio>
+        </div>
+
+        <div class="photo-block">
+            <img src="blok2.png" alt="Фото 2">
+        </div>
+
+        <a href="https://yandex.ru/maps/org/dvorets_brakosochetaniya/191838890767/?ll=50.802226%2C54.426143&z=18.8" target="_blank" class="photo-link">
+            <div class="photo-block">
+                <img src="blok3.png" alt="Локация 1">
+            </div>
+        </a>
+
+        <a href="https://yandex.ru/maps/11119/republic-of-tatarstan/house/ulitsa_titova_25b/YUgYcwdjTkUEQFtufXp3dXpkYw==/?ll=51.503943%2C54.664635&z=20" target="_blank" class="photo-link">
+            <div class="photo-block">
+                <img src="blok4.png" alt="Локация 2">
+            </div>
+        </a>
+
+        <div class="photo-block">
+            <img src="blok5.png" alt="Фото 5">
+        </div>
+
+        <div class="photo-block">
+            <img src="blok6.png" alt="Фото 6">
+        </div>
+
+        <div class="timer-container">
+            <div class="timer-title">До свадьбы осталось:</div>
+            <div class="timer-display">
+                <div class="timer-block">
+                    <span class="timer-number" id="days">00</span>
+                    <span class="timer-label">дней</span>
+                </div>
+                <div class="timer-block">
+                    <span class="timer-number" id="hours">00</span>
+                    <span class="timer-label">часов</span>
+                </div>
+                <div class="timer-block">
+                    <span class="timer-number" id="minutes">00</span>
+                    <span class="timer-label">минут</span>
+                </div>
+                <div class="timer-block">
+                    <span class="timer-number" id="seconds">00</span>
+                    <span class="timer-label">секунд</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="photo-block">
+            <img src="blok7.png" alt="Фото 7">
+        </div>
+
+        <div class="photo-block">
+            <img src="blok8.png" alt="Фото 8">
+        </div>
+
+        <div class="photo-block">
+            <img src="blok9.png" alt="Фото 9">
+        </div>
+
+        <div class="rsvp-container">
+            <form id="wedding-form">
+                
+                <div class="form-group">
+                    <label for="guest-name">ВАШЕ ИМЯ И ФАМИЛИЯ <span class="required">*</span></label>
+                    <input type="text" id="guest-name" name="name" required placeholder="Введите имя и фамилию">
+                </div>
+
+                <div class="form-group">
+                    <label>ПОДТВЕРДИТЕ ПРИСУТСТВИЕ: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label class="custom-radio">
+                            <input type="radio" name="attendance" value="yes" required>
+                            <span class="radio-checkmark"></span>
+                            ДА, С УДОВОЛЬСТВИЕМ!
+                        </label>
+                        <label class="custom-radio">
+                            <input type="radio" name="attendance" value="no" required>
+                            <span class="radio-checkmark"></span>
+                            К СОЖАЛЕНИЮ, НЕ ПОЛУЧИТСЯ.
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>УКАЖИТЕ ВАШЕ ПРЕДПОЧТЕНИЕ В АЛКОГОЛЕ: <span class="required">*</span></label>
+                    <div class="checkbox-group">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" name="alcohol" value="red-wine">
+                            <span class="checkbox-checkmark"></span>
+                            КРАСНОЕ ВИНО
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" name="alcohol" value="white-wine">
+                            <span class="checkbox-checkmark"></span>
+                            БЕЛОЕ ВИНО
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" name="alcohol" value="champagne">
+                            <span class="checkbox-checkmark"></span>
+                            ШАМПАНСКОЕ
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" name="alcohol" value="vodka">
+                            <span class="checkbox-checkmark"></span>
+                            ВОДКА
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" name="alcohol" value="whiskey">
+                            <span class="checkbox-checkmark"></span>
+                            ВИСКИ
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" name="alcohol" value="none">
+                            <span class="checkbox-checkmark"></span>
+                            НЕ ПЬЮ АЛКОГОЛЬ
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="guest-family">БУДЕТЕ ЛИ ВЫ С СЕМЬЕЙ ИЛИ ПАРОЙ? <span class="required">*</span></label>
+                    <input type="text" id="guest-family" name="family" required placeholder="Например: один / с мужем / с семьей (3 человека)">
+                </div>
+
+                <button type="submit" class="submit-btn">Отправить</button>
+            </form>
+        </div>
+
+        <div class="photo-block">
+            <img src="blok10.png" alt="Фото 10">
+        </div>
+
+        <div class="photo-block">
+            <img src="blok11.png" alt="Фото 11">
+        </div>
+
+   </main> 
+
+   <script>
+        // 1. Логика музыки
+        const audio = document.getElementById('audio-track');
+        const playBtn = document.getElementById('play-pause-btn');
+        const playIcon = document.getElementById('play-icon');
+        const pauseIcon = document.getElementById('pause-icon');
+
+        audio.volume = 0.4;
+
+        playBtn.addEventListener('click', () => {
+            if (audio.paused) {
+                audio.play().then(() => {
+                    playIcon.style.display = 'none';
+                    pauseIcon.style.display = 'block';
+                }).catch(err => console.log("Блокировка автоплея браузером"));
+            } else {
+                audio.pause();
+                playIcon.style.display = 'block';
+                pauseIcon.style.display = 'none';
+            }
+        });
+
+        // 2. Логика таймера
+        (function() {
+            const countDownDate = new Date("Aug 8, 2026 12:30:00").getTime();
+
+            const updateTimer = setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countDownDate - now;
+
+                if (distance < 0) {
+                    clearInterval(updateTimer);
+                    document.getElementById("days").textContent = "00";
+                    document.getElementById("hours").textContent = "00";
+                    document.getElementById("minutes").textContent = "00";
+                    document.getElementById("seconds").textContent = "00";
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById("days").textContent = String(days).padStart(2, '0');
+                document.getElementById("hours").textContent = String(hours).padStart(2, '0');
+                document.getElementById("minutes").textContent = String(minutes).padStart(2, '0');
+                document.getElementById("seconds").textContent = String(seconds).padStart(2, '0');
+                
+            }, 1000);
+        })();
+
+        // Функция экранирования спецсимволов для безопасности Markdown в Telegram
+        function escapeMarkdown(text) {
+            return text.replace(/[_*`\[\]()]/g, '\\$&');
+        }
+
+        // 3. Отправка анкеты в Telegram-бот
+        document.getElementById('wedding-form').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+
+            const submitBtn = this.querySelector('.submit-btn');
+            submitBtn.textContent = 'Отправка...';
+            submitBtn.disabled = true;
+
+            const token = '8726294523:AAEamYfx8le_mw2uPdGcexm4DmebnjEUA10';
+            const chatId = '610545628';
+
+            const name = escapeMarkdown(document.getElementById('guest-name').value);
+            
+            const attendanceRadio = document.querySelector('input[name="attendance"]:checked');
+            const attendance = attendanceRadio ? (attendanceRadio.value === 'yes' ? 'ДА, С УДОВОЛЬСТВИЕМ! ✅' : 'К СОЖАЛЕНИЮ, НЕ ПОЛУЧИТСЯ. ❌') : 'Не указано';
+
+            const alcoholCheckboxes = document.querySelectorAll('input[name="alcohol"]:checked');
+            let alcoholSelected = [];
+            alcoholCheckboxes.forEach((cb) => {
+                if(cb.value === 'red-wine') alcoholSelected.push('Красное вино 🍷');
+                if(cb.value === 'white-wine') alcoholSelected.push('Белое вино 🥂');
+                if(cb.value === 'champagne') alcoholSelected.push('Шампанское 🍾');
+                if(cb.value === 'vodka') alcoholSelected.push('Водка 🥃');
+                if(cb.value === 'whiskey') alcoholSelected.push('Виски 🥃');
+                if(cb.value === 'none') alcoholSelected.push('Не пью алкоголь 🙅‍♂️');
+            });
+            const alcoholText = alcoholSelected.length > 0 ? alcoholSelected.join(', ') : 'Не выбрано';
+
+            const family = escapeMarkdown(document.getElementById('guest-family').value);
+
+            const textMessage = `🔔 *Новый ответ на анкету!*\n\n` +
+                                `👤 *Имя и Фамилия:* ${name}\n` +
+                                `❓ *Присутствие:* ${attendance}\n` +
+                                `🍷 *Алкоголь:* ${alcoholText}\n` +
+                                `👨‍👩‍👧‍👦 *С кем будет:* ${family}`;
+
+            const url = `https://api.telegram.org/bot${token}/sendMessage`;
+
+            fetch(url, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    chat_id: chatId,
+                    text: textMessage,
+                    parse_mode: 'Markdown'
+                })
+            })
+            .then(response => {
+                if (response.ok) {
+                    alert('Спасибо! Ваша анкета успешно отправлена.');
+                    document.getElementById('wedding-form').reset(); 
+                } else {
+                    alert('Произошла ошибка при отправке. Попробуйте еще раз.');
+                }
+            })
+            .catch(error => {
+                console.error('Ошибка:', error);
+                alert('Ошибка сети. Проверьте интернет-соединение.');
+            })
+            .finally(() => {
+                submitBtn.textContent = 'Отправить';
+                submitBtn.disabled = false;
+            });
+        });
+    </script>
+</body>
+</html>
